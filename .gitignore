@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.vscode/
+.idea/
+
+# Build output
+build/
+.pio/
+*.hex
+*.elf
+*.bin
+*.o
+*.out
+
+# Logs and temporary files
+*.log
+*.tmp
