@@ -3,6 +3,8 @@
 A small maze game for an Arduino Uno with a 128×64 OLED and five buttons.
 Collect every coin, then step on the exit to win.
 
+It runs on an Arduino Uno with only 2 KB of RAM: maps are stored in flash memory, and the game uses fixed-size arrays with no dynamic memory allocation.
+
 ## Hardware
 
 - Arduino Uno
